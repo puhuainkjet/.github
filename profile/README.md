@@ -24,6 +24,7 @@
 - **GitHub Dataset Repository:** https://github.com/puhuainkjet/industrial-inkjet-printhead-reference-dataset
 - **Hugging Face Datasets:** https://huggingface.co/datasets/puhuainkjet/industrial-inkjet-printhead-reference-dataset
 - **Zenodo Archival DOI (v1.0.0):** https://doi.org/10.5281/zenodo.25495537
+- **Dev.to Engineering Notes:** https://dev.to/puhuainkjet
 - **YouTube:** https://www.youtube.com/@puhuainkjet
 - **Facebook Page:** https://www.facebook.com/profile.php?id=61578163978069
 - **TikTok:** https://www.tiktok.com/@puhuainkjet
